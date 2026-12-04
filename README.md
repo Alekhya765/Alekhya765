@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I am Venkata Alekhya Reddy Kandukuri, a graduate of Dr. K.V. Subba Reddy Institute of Technology (2026).
+
+I am currently learning Data Analytics to create meaningful insights and visualizations that support effective decision-making.
+
+I have experience in building dashboards, data cleaning, and data visualization.
+
+I am now seeking opportunities to apply my knowledge, gain practical experience, and further enhance my skills in the field of Data Analytics.
