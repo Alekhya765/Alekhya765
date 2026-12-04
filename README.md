@@ -22,3 +22,12 @@ I am currently learning Data Analytics to create meaningful insights and visuali
 I have experience in building dashboards, data cleaning, and data visualization.
 
 I am now seeking opportunities to apply my knowledge, gain practical experience, and further enhance my skills in the field of Data Analytics.
+
+
+_____________________________
+
+Tools 
+
+- Languages : Python,Html,CSS
+- Data Analysis : numpy,Pandas,Matplotlib,Seaborn,Data Cleaning
+- Core Concepts : Oops,Statistics
